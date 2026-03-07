@@ -1,0 +1,140 @@
+/* Variables and Fonts */
+:root {
+  --primary-color: #aee5c2;   
+  --accent-color: #4c6b57;    
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #ffffff;
+  --heading-font: 'Merriweather', serif;
+  --body-font: 'Nunito', sans-serif;
+}
+
+/*  Global Styles */
+body {
+  font-family: var(--body-font);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/*  Header and Navegation */
+header {
+  background-color: var(--primary-color);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--accent-color);
+}
+
+#course-title {
+  display: block; 
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+
+nav {
+  display: flex; 
+  justify-content: center;
+  background-color: #333; /* links */
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: var(--accent-color); /* hover effect */
+  color: white;
+}
+
+/* Main y Layout */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  display: grid; 
+  grid-template-columns: 2fr 1fr; /* "About Me" and "Resources" */
+  gap: 20px;
+}
+
+h1 {
+  grid-column: 1 / -1; 
+  text-align: center;
+  font-family: var(--heading-font);
+  color: var(--accent-color);
+}
+
+/* Cards */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid #ddd;
+  border-top: 10px solid var(--accent-color);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  background-color: var(--accent-color);
+  color: white;
+  margin: -20px -20px 20px -20px; 
+  padding: 10px;
+  text-align: center;
+  font-size: 1.2rem;
+  border-radius: 5px 5px 0 0;
+}
+
+/* Images and Lists */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.link-list {
+  list-style: none;
+  padding: 0;
+}
+
+.link-list li {
+  margin-bottom: 10px;
+}
+
+.link-list a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.link-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary-color);
+  color: var(--accent-color);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 4px solid var(--accent-color);
+}
+
+footer p {
+  color: var(--accent-color); 
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+/* Phones */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr; /* Hamburguer */
+  }
+}
