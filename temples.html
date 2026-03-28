@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,15 +7,18 @@
     <meta name="description" content="Temple album with lazy loading and JavaScript filters for WDD 131.">
     <meta name="author" content="Saori Dominguez">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles/temples.css">
     <link rel="stylesheet" href="styles/temples-large.css">
     <script src="scripts/temples.js" defer></script>
   </head>
   <body>
     <header>
-      <h1>Temple Album</h1>
+      <div class="site-name">Temple Album</div>
 
-      <!-- Hamburguer button -->
       <button id="menu" aria-label="Toggle navigation menu">☰</button>
 
       <nav class="navigation">
@@ -28,10 +31,10 @@
     </header>
 
     <main>
-      <h2 id="filterTitle">All Temples</h2>
+      <h1 id="filterTitle">Temple Album</h1>
 
       <div id="templeCards" class="temple-grid">
-        <!-- JS -->
+        <!-- JS creates the figures -->
       </div>
     </main>
 
