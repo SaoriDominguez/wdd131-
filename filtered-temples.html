@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Temple Album – Filtered</title>
+    <meta name="description" content="Temple album with lazy loading and JavaScript filters for WDD 131.">
+    <meta name="author" content="Saori Dominguez">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/filtered-temples.css">
+    <link rel="stylesheet" href="styles/filtered-temples-large.css">
+    <script src="scripts/filtered-temples.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="site-name">Temple Album</div>
+
+      <button id="menu" aria-label="Toggle navigation menu">☰</button>
+
+      <nav class="navigation">
+        <a href="#" data-filter="home">Home</a>
+        <a href="#" data-filter="old">Old</a>
+        <a href="#" data-filter="new">New</a>
+        <a href="#" data-filter="large">Large</a>
+        <a href="#" data-filter="small">Small</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1 id="filterTitle">Temple Album</h1>
+
+      <div id="templeCards" class="temple-grid">
+        <!-- JS creates the figures -->
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="currentyear"></span> Saori Dominguez – Mexico</p>
+      <p id="lastModified"></p>
+    </footer>
+  </body>
+</html>
