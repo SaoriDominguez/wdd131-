@@ -93,9 +93,9 @@ const temples = [
 const cardsContainer = document.querySelector("#templeCards");
 const filterTitle = document.querySelector("#filterTitle");
 
-// construye las tarjetas
+// cards
 function renderTemples(list) {
-  cardsContainer.innerHTML = ""; // limpia
+  cardsContainer.innerHTML = ""; // clean
 
   list.forEach((temple) => {
     const card = document.createElement("article");
@@ -124,7 +124,7 @@ function getTempleYear(temple) {
   return parseInt(temple.dedicated, 10);
 }
 
-// ---------- Filtros ----------
+// ---------- Filters ----------
 function applyFilter(filter) {
   let filtered = temples;
   let title = "All Temples";
@@ -163,20 +163,19 @@ navLinks.forEach((link) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
 
-    // clase activa
     navLinks.forEach((l) => l.classList.remove("active"));
     link.classList.add("active");
 
     const filter = link.dataset.filter;
     applyFilter(filter);
 
-    // cerrar menú en mobile
+    // close menu in mobile
     navigation.classList.remove("open");
     menuButton.classList.remove("open");
   });
 });
 
-// ---------- Hamburguesa ----------
+// ---------- Hamburger ----------
 const menuButton = document.querySelector("#menu");
 const navigation = document.querySelector(".navigation");
 
@@ -185,8 +184,8 @@ menuButton.addEventListener("click", () => {
   menuButton.classList.toggle("open");
 });
 
-// ---------- Footer dinámico ----------
-const yearSpan = document.querySelector("#currentyear");
+// ---------- Footer ----------
+const yearSpan = document.querySelector("#current year");
 const lastModifiedP = document.querySelector("#lastModified");
 
 const now = new Date();
